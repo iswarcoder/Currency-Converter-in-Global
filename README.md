@@ -21,6 +21,9 @@ It allows users to convert currencies in real time using a live exchange-rate AP
 
 📱 Fully responsive UI (mobile & desktop)
 
+
+LIVE CURRENCY 💵 CONVERT -https://iswarcoder.github.io/Currency-Converter-in-Global/
+
 🛠️ Technologies Used
 
 HTML5 – Structure of the application 
@@ -78,6 +81,6 @@ API data filtering for valid currencies
 
 👨‍💻 Author
 
-RAJA
+ISWAR BEHERA
 Frontend Web Developer
 📌 HTML | CSS | JavaScript
