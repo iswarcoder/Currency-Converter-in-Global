@@ -1,86 +1,104 @@
-🌍 Currency Converter Web App
+# 🌍 Currency Converter
 
 A modern and responsive Currency Converter web application built using HTML, CSS, and JavaScript.
-It allows users to convert currencies in real time using a live exchange-rate API, with country flags and conversion history support.
 
-🚀 Features
+This application allows users to convert currencies in real-time and maintain a conversion history.
 
-🔄 Real-time currency conversion
+---
 
-🌐 Supports multiple global currencies
+## 📌 Project Overview
 
-🏳️ Country flags update automatically
+The Currency Converter allows users to:
 
-🔁 One-click currency swap
+- Convert one currency to another
+- View real-time exchange rates
+- Swap currencies instantly
+- See country flags automatically
+- Save conversion history
+- Reuse previous conversions
+- Clear conversion history
 
-🕒 Conversion history saved using LocalStorage
+---
 
-🗑️ Clear history option
+## 🚀 Features
 
-⚡ Fast API response with debounce optimization
+- 🔄 Real-time currency conversion
+- 🌐 150+ supported currencies
+- 🏳 Automatic country flag update
+- 🔁 Currency swap functionality
+- 🕒 Conversion history with timestamp
+- ❌ Delete individual history items
+- 🧹 Clear all history
+- 💾 Data stored using Local Storage
+- 📱 Fully responsive design
+- 🎨 Modern glassmorphism UI
 
-📱 Fully responsive UI (mobile & desktop)
+---
 
+## 🛠 Technologies Used
 
-LIVE CURRENCY 💵 CONVERT -https://iswarcoder.github.io/Currency-Converter-in-Global/
+- HTML5
+- CSS3 (Responsive + Glass UI)
+- JavaScript (ES6)
+- Exchange Rate API (https://open.er-api.com)
+- Flags API (https://flagsapi.com)
 
-🛠️ Technologies Used
+---
 
-HTML5 – Structure of the application 
+## 📂 Project Structure
 
-file
+- index.html – Main webpage structure
+- style.css – Styling and responsive layout
+- script.js – Currency conversion logic and history handling
+- codes.js – Currency-to-country flag mapping
 
-CSS3 – Modern UI, glassmorphism design, responsive layout 
+---
 
-style
+## ⚙ How It Works
 
-JavaScript (ES6) – Logic, API handling, DOM manipulation, history management 
+1. User enters an amount.
+2. Selects "From" currency.
+3. Selects "To" currency.
+4. Clicks "Get Exchange Rate".
+5. App fetches real-time rate from API.
+6. Converted result is displayed.
+7. Conversion is saved to history.
 
-main
+---
 
-Exchange Rate API – Live currency data
+## 💾 Local Storage Usage
 
-Flags API – Country flag display
+The application stores:
 
-📂 Project Structure
-Currency-Converter/
-│
-├── index.html        # Main HTML file
-├── style.css         # Styling and responsive design
-├── main.js           # Core logic & API integration
-├── codes.js          # Currency & country code mapping
-└── README.md         # Project documentation
+- Conversion history
+- Maximum 25 recent conversions
+- Each conversion includes:
+  - Amount
+  - From currency
+  - To currency
+  - Result
+  - Exchange rate
+  - Timestamp
 
-⚙️ How It Works
+---
 
-User enters an amount
-
-Selects From and To currencies
-
-App fetches live exchange rates from API
-
-Converted value is displayed instantly
-
-Conversion is saved in history (LocalStorage)
-
-User can reuse or delete past conversions
-
-🧠 Advanced Concepts Used
-
-Debouncing for performance optimization
-
-LocalStorage for persistent data
-
-Dynamic DOM manipulation
-
-Error handling for unavailable rates
-
-API data filtering for valid currencies
+## 🌍 Live 
+You can go-https://iswarcoder.github.io/Currency-Converter-in-Global/
 
 
 
-👨‍💻 Author
+---
+
+## 🔮 Future Improvements
+
+- Add chart visualization of exchange trends
+- Add dark/light mode toggle
+- Add favorite currency pairs
+- Add backend support
+- Add currency rate alerts
+
+---
+
+## 👨‍💻 Author
 
 ISWAR BEHERA
-Frontend Web Developer
-📌 HTML | CSS | JavaScript
